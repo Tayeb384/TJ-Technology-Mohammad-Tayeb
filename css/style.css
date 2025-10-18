@@ -1,0 +1,36 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.hover-custom-1:hover {
+  color: rgba(29, 240, 255, 0.425);
+}
+.hover-custom-2:hover {
+  color: rgba(212, 0, 255, 0.425);
+}
+.hover-custom-3:hover {
+  color: rgba(53, 255, 3, 0.425);
+}
+
+.hover-custom:hover {
+  color: rgba(207, 231, 201, 0.815);
+}
+.hover-sizing {
+  transition: all ease-in-out;
+}
+
+.hover-sizing:hover {
+  color: red;
+}

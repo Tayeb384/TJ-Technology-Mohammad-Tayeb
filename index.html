@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayeb Portfolio | Home</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+
+<body>
+  <header class="mb-5">
+    <nav class="navbar navbar-expand-sm bg-body-tertiary shadow-lg position-fixed w-100 z-3">
+      <div class="container-fluid">
+        <img width="80px" height="80px" src="images/icons/logo.png" alt="logo">
+        <button class="navbar-toggler shadow-lg" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <svg width="20" height="40" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+            data-rtl-flip="" class="icon-lg text-token-text-secondary mx-2">
+            <path
+              d="M11.8008 12.6826C12.1036 12.7448 12.3311 13.0128 12.3311 13.334C12.3307 13.6549 12.1034 13.9232 11.8008 13.9854L11.666 13.999H3.33301C2.96607 13.9989 2.66832 13.7009 2.66797 13.334C2.66797 12.9668 2.96585 12.6691 3.33301 12.6689H11.666L11.8008 12.6826Z">
+            </path>
+            <path
+              d="M9.16992 6.00195C9.17007 6.45966 9.22432 6.90473 9.32422 7.33203H3.33301C2.96596 7.3319 2.66814 7.03403 2.66797 6.66699C2.66797 6.2998 2.96585 6.00209 3.33301 6.00195H9.16992Z">
+            </path>
+          </svg>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">My Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-secondry" href="contact.html">Contact Me</a>
+            </li>
+          </ul>
+          <div class="text-end p-3">
+            <button id="lightMode" class="btn btn-outline-warning btn-sm me-2 rounded-circle shadow-sm">
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <button id="darkMode" class="btn btn-outline-secondary btn-sm rounded-circle shadow-lg">
+              <i class="bi bi-moon-fill"></i>
+            </button>
+    </nav>
+  </header>
+  <main class="mt-5">
+    <div id="advancedCarousel" class="carousel slide" data-bs-ride="carousel">
+      <!-- نقاط پایین اسلایدر -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#advancedCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#advancedCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#advancedCarousel" data-bs-slide-to="2"></button>
+      </div>
+
+      <!-- تصاویر و محتوا -->
+      <div class="container mt-5 mb-5 d-flex justify-content-center align-items-center">
+        <div class="col-md-10 col-lg-8">
+          <div class="carousel-inner shadow-lg">
+            <!-- <div class="carousel-item active">
+              <img src="images/slider/pc.png" class="d-block w-100 rounded" alt="اسلاید 1">
+              <div class="carousel-caption d-md-block">
+                <h5>High-level project implementation</h5>
+                <p>You will find beauty in our projects.</p>
+                <a href="projects.html" class="btn btn-outline-primary">See More</a>
+              </div>
+            </div> -->
+            <div class="carousel-item active">
+              <img src="images/slider/pc.jpg" class="d-block w-100 rounded" alt="اسلاید 2">
+              <div class="carousel-caption d-md-block">
+                <h5>High-level project implementation</h5>
+                <p>You will find beauty in our projects.</p>
+                <a href="projects.html" class="btn btn-outline-primary">See More</a>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <img src="images/slider/support.png" class="d-block w-100 rounded" alt="اسلاید 2">
+              <div class="carousel-caption d-md-block">
+                <h5>At your service every day.</h5>
+                <p>Always Here, Always Ready for You</p>
+                <a href="contact.html" class="btn btn-outline-success">Get Started</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img src="images/slider/preach.png" class="d-block w-100 rounded" alt="اسلاید 3">
+              <div class="carousel-caption d-md-block">
+                <h5>Professional Programming</h5>
+                <p>The Best and Most Innovative Designs</p>
+                <a href="about.html" class="btn btn-outline-warning">Learn More</a>
+              </div>
+            </div>
+            <!-- دکمه‌های قبلی و بعدی -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#advancedCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#advancedCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="shadow-lg bg-light text-secondary p-4 text-center">
+    <p class="">© 2025 Mohammad Tayeb. All Rights Reserved.</p>
+  </footer>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
